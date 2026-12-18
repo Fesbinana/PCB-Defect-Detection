@@ -1,0 +1,17 @@
+Filename,Category,Actual,PyTorch Prediction,ONNX Prediction,PyTorch Defect Score,ONNX Defect Score,Absolute Difference,Prediction Agreement,Correct Classification,Within Tolerance
+pcb1/Defective/072.JPG,pcb1,Defective,Defective,Defective,0.5707306265830994,0.570729,1.6265830993233976e-06,True,True,True
+pcb1/Defective/089.JPG,pcb1,Defective,Defective,Defective,0.8582097291946411,0.85821,2.7080535891510493e-07,True,True,True
+pcb1/Normal/0902.JPG,pcb1,Normal,Normal,Normal,2.1583191482932307e-05,2.2e-05,4.168085170676926e-07,True,True,True
+pcb1/Normal/0789.JPG,pcb1,Normal,Normal,Normal,0.13694751262664795,0.136947,5.126266479360542e-07,True,True,True
+pcb2/Defective/012.JPG,pcb2,Defective,Defective,Defective,0.9932290315628052,0.993229,3.156280514726717e-08,True,True,True
+pcb2/Defective/018.JPG,pcb2,Defective,Defective,Defective,0.9997100234031677,0.99971,2.34031677370794e-08,True,True,True
+pcb2/Normal/0468.JPG,pcb2,Normal,Normal,Normal,0.0011451408499851823,0.001145,1.4084998518231785e-07,True,True,True
+pcb2/Normal/0046.JPG,pcb2,Normal,Normal,Normal,0.0013778270222246647,0.001378,1.7297777533541343e-07,True,True,True
+pcb3/Defective/011.JPG,pcb3,Defective,Defective,Defective,0.999502420425415,0.999502,4.204254150375064e-07,True,True,True
+pcb3/Defective/051.JPG,pcb3,Defective,Defective,Defective,0.9862289428710938,0.986229,5.712890627229683e-08,True,True,True
+pcb3/Normal/0580.JPG,pcb3,Normal,Normal,Normal,0.03144765645265579,0.031448,3.4354734420455335e-07,True,True,True
+pcb3/Normal/0993.JPG,pcb3,Normal,Defective,Defective,0.703307032585144,0.703306,1.0325851440562417e-06,True,False,True
+pcb4/Defective/000.JPG,pcb4,Defective,Defective,Defective,0.8647295236587524,0.864729,5.236587524715119e-07,True,True,True
+pcb4/Defective/026.JPG,pcb4,Defective,Defective,Defective,0.8786700963973999,0.87867,9.639739995126462e-08,True,True,True
+pcb4/Normal/0965.JPG,pcb4,Normal,Defective,Defective,0.4587474763393402,0.458748,5.236606597791571e-07,True,False,True
+pcb4/Normal/0076.JPG,pcb4,Normal,Defective,Defective,0.8252580165863037,0.825258,1.6586303663856938e-08,True,False,True

@@ -1,0 +1,17 @@
+Filename,Category,Actual,PyTorch Prediction,PyTorch Defect Score
+pcb1/Defective/072.JPG,pcb1,Defective,Defective,0.5707306265830994
+pcb1/Defective/089.JPG,pcb1,Defective,Defective,0.8582097291946411
+pcb1/Normal/0902.JPG,pcb1,Normal,Normal,2.1583191482932307e-05
+pcb1/Normal/0789.JPG,pcb1,Normal,Normal,0.13694751262664795
+pcb2/Defective/012.JPG,pcb2,Defective,Defective,0.9932290315628052
+pcb2/Defective/018.JPG,pcb2,Defective,Defective,0.9997100234031677
+pcb2/Normal/0468.JPG,pcb2,Normal,Normal,0.0011451408499851823
+pcb2/Normal/0046.JPG,pcb2,Normal,Normal,0.0013778270222246647
+pcb3/Defective/011.JPG,pcb3,Defective,Defective,0.999502420425415
+pcb3/Defective/051.JPG,pcb3,Defective,Defective,0.9862289428710938
+pcb3/Normal/0580.JPG,pcb3,Normal,Normal,0.03144765645265579
+pcb3/Normal/0993.JPG,pcb3,Normal,Defective,0.703307032585144
+pcb4/Defective/000.JPG,pcb4,Defective,Defective,0.8647295236587524
+pcb4/Defective/026.JPG,pcb4,Defective,Defective,0.8786700963973999
+pcb4/Normal/0965.JPG,pcb4,Normal,Defective,0.4587474763393402
+pcb4/Normal/0076.JPG,pcb4,Normal,Defective,0.8252580165863037

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>PCB Quality Inspection System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header class="header">
+        <div>
+            <h1>PCB Quality Inspection System</h1>
+            <p>Deep Learning | Automated Visual Inspection</p>
+        </div>
+
+        <span class="system-status" id="systemStatus">
+            Connecting...
+        </span>
+    </header>
+
+    <main class="container">
+
+        <!-- Model performance overview -->
+
+        <section class="metrics">
+
+            <div class="metric-card">
+                <p>Active Model</p>
+                <h2>ResNet18</h2>
+                <span>ONNX Runtime</span>
+            </div>
+
+            <div class="metric-card">
+                <p>Internal Test Accuracy</p>
+                <h2>94.57%</h2>
+                <span>497 held-out images</span>
+            </div>
+
+            <div class="metric-card">
+                <p>Internal Test ROC-AUC</p>
+                <h2>0.9662</h2>
+                <span>ResNet18 evaluation</span>
+            </div>
+
+            <div class="metric-card">
+                <p>Deployment Agreement</p>
+                <h2>100%</h2>
+                <span>16 validation images</span>
+            </div>
+
+        </section>
+
+        <!-- Image inspection -->
+
+        <section class="inspection-grid">
+
+            <div class="panel">
+
+                <h2>Image Inspection</h2>
+
+                <p>Upload a printed circuit board image.</p>
+
+                <form id="inspectionForm">
+
+                    <label class="upload-area" for="imageInput">
+
+                        <span id="uploadText">
+                            Click to select a PCB image
+                        </span>
+
+                        <img id="imagePreview"
+                             alt="PCB image preview"
+                             hidden>
+
+                        <input type="file"
+                               id="imageInput"
+                               name="image"
+                               accept=".jpg,.jpeg,.png"
+                               required>
+
+                    </label>
+
+                    <p id="fileName">No image selected</p>
+
+                    <button type="submit" id="inspectButton">
+                        Inspect PCB
+                    </button>
+
+                </form>
+
+                <p id="errorMessage" role="alert"></p>
+
+            </div>
+
+            <!-- Prediction results -->
+
+            <div class="panel">
+
+                <h2>Inspection Results</h2>
+
+                <div id="predictionResult"
+                     class="prediction-result"
+                     aria-live="polite">
+
+                    Awaiting inspection
+
+                </div>
+
+                <div class="score-section">
+
+                    <div class="score-label">
+                        <span>Defect Score</span>
+                        <strong id="defectScore">--</strong>
+                    </div>
+
+                    <div class="progress-track">
+                        <div id="defectBar"
+                             class="progress-fill defect">
+                        </div>
+                    </div>
+
+                    <div class="score-label">
+                        <span>Normal Score</span>
+                        <strong id="normalScore">--</strong>
+                    </div>
+
+                    <div class="progress-track">
+                        <div id="normalBar"
+                             class="progress-fill normal">
+                        </div>
+                    </div>
+
+                    <div class="threshold">
+                        <span>Decision Threshold</span>
+                        <strong id="thresholdValue">36.86%</strong>
+                    </div>
+
+                    <p id="decisionExplanation">
+                        Upload an image to generate a prediction.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Inspection history -->
+
+        <section class="panel history-panel">
+
+            <div class="section-header">
+
+                <h2>Inspection History</h2>
+
+                <button id="exportButton" type="button">
+                    Export CSV
+                </button>
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Filename</th>
+                            <th>Prediction</th>
+                            <th>Defect Score</th>
+                            <th>Inspection Time</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="historyBody">
+                        <tr>
+                            <td colspan="4">
+                                No inspections recorded yet.
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Research limitations -->
+
+        <section class="panel limitations">
+
+            <h2>Model Limitations</h2>
+
+            <p>
+                This system is a research prototype developed
+                using the VisA PCB dataset.
+            </p>
+
+            <p>
+                ResNet18 achieved 94.57% accuracy on the internal
+                test set but only 29.05% on the held-out PCB4
+                category.
+            </p>
+
+            <p>
+                Classification scores are not calibrated
+                probabilities. Human verification is required,
+                especially for unfamiliar PCB designs.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        PCB Quality Inspection System |
+        MSc Data Science |
+        Deep Learning Applications
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+</html>
